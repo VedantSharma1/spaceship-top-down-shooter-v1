@@ -46,7 +46,7 @@ class Game {
         this.canvas = canvas
         this.width = this.canvas.width
         this.height = this.canvas.height
-        this.debug = true
+        this.debug = false
         this.rotationAngle = 0
 
         this.keys = {
@@ -60,9 +60,9 @@ class Game {
 
         window.addEventListener('keyup', e =>{
             //debug if e is pressed
-            if (e.key === 'e'){
-                this.debug = !this.debug
-            }
+            // if (e.key === 'e'){
+            //     this.debug = !this.debug
+            // }
         })
 
         window.addEventListener('mousemove', e =>{
